@@ -4,7 +4,7 @@
 
 <br><br>
 
-<img src="https://img.shields.io/badge/version-1.0.1-blue?style=flat-square" />
+<img src="https://img.shields.io/badge/version-1.0.4-blue?style=flat-square" />
 <img src="https://img.shields.io/badge/platform-Windows_x64-0078D6?style=flat-square&logo=windows" />
 <img src="https://img.shields.io/badge/license-Free-success?style=flat-square" />
 <img src="https://img.shields.io/badge/status-Active-brightgreen?style=flat-square" />
@@ -15,7 +15,7 @@
 
 <br>
 
-[<img src="https://img.shields.io/badge/⬇_СКАЧАТЬ-v1.0.1-5B8CFF?style=for-the-badge" alt="Download" />](https://github.com/Khudoidod-dev/TAJGROUP-Kiro-Manager/releases/latest)
+[<img src="https://img.shields.io/badge/⬇_СКАЧАТЬ-v1.0.4-5B8CFF?style=for-the-badge" alt="Download" />](https://github.com/Khudoidod-dev/TAJGROUP-Kiro-Manager/releases/latest)
 
 <br>
 
@@ -33,19 +33,21 @@
 
 <div align="center">
 
-### 🆕 Что нового в v1.0.1
+### 🆕 Что нового в v1.0.4
 
 </div>
 
 | Новинка | Описание |
 |:--|:--|
-| 🩺 **Проверка всех токенов** | Одна кнопка проверяет живость токенов всех аккаунтов и показывает сводку (живые / мёртвые) |
-| 🔍 **Фильтр мёртвых** | Мгновенно показать только нерабочие аккаунты для быстрой чистки, кнопка «Показать все» возвращает список |
-| 🖥 **Синхронизация с Kiro IDE** | Кнопка «Обновить из IDE» — определяет и подсвечивает аккаунт, залогиненный в Kiro IDE прямо сейчас (или импортирует его) |
-| 📧 **PNTR Email сервис** | Новый источник почты для регистрации — настройка прямо в интерфейсе (токен, домен, subdomain), проверка токена в один клик |
-| 👁 **Показать/скрыть токен** | Удобный просмотр скрытых токенов при настройке |
-| 🌐 **Прокси-пул в регистрации** | Ротация IP для каждой задачи регистрации, авто-обход нерабочих прокси |
-| ⚙️ **Умный экспорт JSON** | Перед экспортом аккаунта токен автоматически обновляется — файл всегда рабочий |
+| 🎨 **Компактный интерфейс** | Панель больше не обрезается, карточки стали чище, второстепенные действия перенесены в меню `⋯` |
+| 🔄 **Быстрая проверка** | Кнопка «Проверить аккаунт» снова видна прямо на карточке |
+| 📁 **Улучшенные группы** | Поиск, фильтры, массовый выбор и перенос аккаунтов в нужную группу |
+| 📥 **Импорт в группу** | Добавление и JSON/CSV/TXT-импорт автоматически используют открытую группу |
+| 📝 **Заметки аккаунта** | Логин, пароль, 2FA и собственные заметки в зашифрованном локальном хранилище |
+| 🌐 **Исправленный прокси-пул** | Восстановлены статусы, фильтры, привязки, ротация и автоматическое отключение нерабочих прокси |
+| 🛡 **Стабильное соединение** | Нерабочий привязанный прокси больше не вызывает массовый `fetch failed` |
+| 🇷🇺 **Русский интерфейс** | Китайские подписи в основных разделах заменены русскими |
+| ✅ **0 ошибок TypeScript** | Полная проверка main и renderer проходит без ошибок |
 
 <br>
 
@@ -160,7 +162,7 @@ OpenAI и Claude совместимые эндпоинты.
 #### Шаг 2 — Установите
 
 1. [Скачайте установщик](https://github.com/Khudoidod-dev/TAJGROUP-Kiro-Manager/releases/latest)
-2. Запустите `TAJGROUP-Kiro-Manager-1.0.1-setup.exe`
+2. Запустите `TAJGROUP-Kiro-Manager-1.0.4-setup.exe`
 3. Следуйте инструкциям
 
 #### Шаг 3 — Активируйте
@@ -214,6 +216,15 @@ OpenAI и Claude совместимые эндпоинты.
 <br>
 
 ## 🇬🇧 English
+
+### 🆕 Version 1.0.4
+
+- Compact responsive account interface
+- Bulk group assignment and import into the active group
+- Encrypted account notes: login, password, 2FA and custom fields
+- Fixed proxy pool, registration proxy rotation and connection fallback
+- Restored quick account check on every card
+- Main and renderer TypeScript checks pass with zero errors
 
 ### ✨ Features
 
@@ -288,6 +299,15 @@ Detect the account logged into Kiro IDE.
 <br>
 
 ## 🇹🇯 Тоҷикӣ
+
+### 🆕 Версияи 1.0.4
+
+- Интерфейси фишурда ва мутобиқшавандаи аккаунтҳо
+- Интихоби якчанд аккаунт ва гузаронидан ба гурӯҳи лозима
+- Қайдҳои рамзгузоришуда: логин, парол, 2FA ва майдонҳои иловагӣ
+- Ислоҳи proxy pool, бақайдгирӣ ва пайвастшавӣ
+- Тугмаи санҷиши аккаунт дубора дар карточка намоён аст
+- Санҷиши TypeScript бе ягон хато мегузарад
 
 ### ✨ Имконият
 
